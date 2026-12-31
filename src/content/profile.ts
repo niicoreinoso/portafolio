@@ -4,11 +4,11 @@
 export const profile = {
   name: "Nicolás Reinoso",
   shortName: "Nicolás",
-  role: "Estudiante de Sistemas de Información",
+  role: "Socio fundador de NJ Studio y estudiante de Sistemas de Información",
   location: "Buenos Aires, Argentina",
   email: "nicoereinoso5@gmail.com",
   github: "niicoreinoso",
-  linkedin: "", // ej: "https://www.linkedin.com/in/tu-usuario"
+  linkedin: "https://www.linkedin.com/in/nicolas-reinoso-867805309/",
   cvUrl: "", // ej: "/cv-nicolas-reinoso.pdf" (poné el PDF en /public)
   photo: "", // ej: "/foto.jpg" (poné la imagen en /public). Si está vacío se muestran tus iniciales.
 
@@ -16,7 +16,7 @@ export const profile = {
   now: {
     studying: "Lic. en Sistemas · FCE-UBA",
     learning: "React, SQL y análisis de datos",
-    seeking: "Mi primera pasantía en IT",
+    seeking: "Pasantía o part time en IT",
   },
 
   headline:
@@ -41,6 +41,7 @@ export const profile = {
   // revisar
   about: [
     "Soy Nicolás, estudiante de la Licenciatura en Sistemas de Información de las Organizaciones. Me gusta entender cómo funciona una organización, detectar qué se puede mejorar y construir la herramienta que lo resuelva.",
+    "Soy socio fundador de NJ Studio, junto a Juan: desarrollamos sistemas, tableros y automatizaciones para pymes. Hoy estamos poniendo en marcha un sistema de socios y cuotas para un club y una tienda online con panel propio.",
     "Me gusta aprender haciendo. Cada materia la complemento con proyectos propios, donde pruebo tecnologías nuevas y pongo en práctica lo que veo en la facultad. Valoro el trabajo ordenado, la comunicación clara y el código que otra persona puede entender.",
   ],
 
@@ -54,6 +55,7 @@ export const profile = {
   // Datos rápidos debajo de la foto. Los que quedan vacíos no se muestran. (completar)
   facts: [
     { label: "Base", value: "Buenos Aires" },
+    { label: "Estudio", value: "njstudio.com.ar" },
     { label: "Carrera", value: "Lic. en Sistemas, FCE-UBA" },
     { label: "Idiomas", value: "" },
     { label: "Fuera de la facu", value: "" },
@@ -106,11 +108,11 @@ export const profile = {
   // revisar
   growth: {
     intro:
-      "Busco dar mis primeros pasos profesionales en roles donde pueda aportar desde el análisis y la tecnología, y seguir creciendo con equipos que valoren el aprendizaje.",
+      "Desarrollo para pymes en NJ Studio y busco sumar experiencia en un equipo donde pueda aportar desde el análisis y la tecnología, y seguir aprendiendo.",
     // Un camino: hoy, próximo paso y meta
     goals: [
-      { stage: "Hoy", title: "Aprendo haciendo", text: "Complemento la carrera con proyectos propios, cursos y certificaciones, y documento todo en GitHub." },
-      { stage: "Próximo", title: "Mi primera pasantía", text: "Pasantías o posiciones junior en análisis funcional, análisis de datos o desarrollo." },
+      { stage: "Hoy", title: "NJ Studio y la facultad", text: "Desarrollo sistemas para pymes con mi socio mientras curso la carrera, y lo complemento con proyectos propios." },
+      { stage: "Próximo", title: "Pasantía o part time", text: "Pasantías o posiciones junior en análisis funcional, análisis de datos o desarrollo." },
       { stage: "Meta", title: "Un perfil híbrido", text: "Alguien que entiende el negocio y también sabe construir la solución." },
     ],
   },
